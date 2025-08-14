@@ -1,0 +1,23 @@
+#BlueJ class context
+comment0.target=FoodTrackerScreen
+comment1.params=dashboardScreen
+comment1.target=FoodTrackerScreen(DashboardScreen)
+comment10.params=args
+comment10.target=void\ main(java.lang.String[])
+comment2.params=
+comment2.target=FoodTrackerScreen()
+comment3.params=primaryStage
+comment3.target=void\ start(javafx.stage.Stage)
+comment4.params=csvFilePath
+comment4.target=void\ loadCSVData(java.lang.String)
+comment5.params=value
+comment5.target=double\ parseDoubleOrDefault(java.lang.String)
+comment6.params=primaryStage
+comment6.target=void\ openQuantityInputScreen(javafx.stage.Stage)
+comment7.params=message
+comment7.target=void\ showAlert(java.lang.String)
+comment8.params=
+comment8.target=javafx.scene.control.TableView\ createTableViewWithCheckbox()
+comment9.params=item\ empty
+comment9.target=void\ updateItem(javafx.scene.control.CheckBox,\ boolean)
+numComments=11

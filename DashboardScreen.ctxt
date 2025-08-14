@@ -1,0 +1,25 @@
+#BlueJ class context
+comment0.target=DashboardScreen
+comment1.params=username
+comment1.target=DashboardScreen(java.lang.String)
+comment10.params=
+comment10.target=int\ getMealCount()
+comment11.params=args
+comment11.target=void\ main(java.lang.String[])
+comment2.params=
+comment2.target=DashboardScreen()
+comment3.params=primaryStage
+comment3.target=void\ start(javafx.stage.Stage)
+comment4.params=
+comment4.target=void\ openFoodTrackerScreen()
+comment5.params=
+comment5.target=void\ openDailyLogScreen()
+comment6.params=
+comment6.target=void\ openCalorieGraphScreen()
+comment7.params=
+comment7.target=void\ openUserGuideScreen()
+comment8.params=mealCalories
+comment8.target=void\ logMeal(double)
+comment9.params=
+comment9.target=double\ getTotalCalories()
+numComments=12

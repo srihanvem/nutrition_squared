@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=RegisterScreen
+comment1.params=primaryStage
+comment1.target=void\ start(javafx.stage.Stage)
+comment2.params=primaryStage
+comment2.target=void\ handleRegister(javafx.stage.Stage)
+comment3.params=title\ content
+comment3.target=void\ showErrorAlert(java.lang.String,\ java.lang.String)
+comment4.params=field
+comment4.target=void\ makeNumericOnly(javafx.scene.control.TextField)
+comment5.params=args
+comment5.target=void\ main(java.lang.String[])
+numComments=6

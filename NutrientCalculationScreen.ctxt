@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=NutrientCalculationScreen
+comment1.params=selectedFoods
+comment1.target=NutrientCalculationScreen(javafx.collections.ObservableList)
+comment2.params=selectedFoods
+comment2.target=void\ showNutrientScreen(javafx.collections.ObservableList)
+comment3.params=primaryStage
+comment3.target=void\ start(javafx.stage.Stage)
+comment4.params=args
+comment4.target=void\ main(java.lang.String[])
+numComments=5
